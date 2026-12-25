@@ -1,6 +1,6 @@
 # second-project
 
-# OBJECTIVE
+## OBJECTIVE
 To study the role of emotional intelligence in conflict management at Dollar Exportss, Tirupur.
 
 ## WORK CARRIED OUT
