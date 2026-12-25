@@ -1,4 +1,4 @@
-# second-project
+# EMOTIONAL INTELLIGENCE AND CONFLICT MANAGEMENT 
 
 ## OBJECTIVE
 To study the role of emotional intelligence in conflict management at Dollar Exportss, Tirupur.
